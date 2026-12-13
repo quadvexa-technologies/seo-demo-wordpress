@@ -1,0 +1,98 @@
+/* Baseline stylesheet intentionally retaining WP-ISS-07/08 defects for baseline capture */
+.kalinga-demo-banner {
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 13px;
+  padding: 8px 16px;
+  text-align: center;
+}
+.kalinga-wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.kalinga-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+}
+.kalinga-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 18px;
+}
+.kalinga-hero img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+/* WP-ISS-08: Unwrapped fixed wide table causing mobile horizontal overflow > 390px */
+.amc-wide-table {
+  width: 760px;
+  min-width: 760px;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+.amc-wide-table th,
+.amc-wide-table td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 12px;
+  text-align: left;
+}
+/* WP-ISS-08: Deliberately low-contrast footer links (#94a3b8 on #ffffff < 4.5:1 WCAG AA) */
+.kalinga-baseline-footer {
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  padding: 28px 16px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+.kalinga-baseline-footer a {
+  color: #94a3b8;
+  text-decoration: underline;
+}
+.kalinga-form-box {
+  max-width: 640px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+}
+.kalinga-form-row {
+  margin-bottom: 14px;
+}
+.kalinga-field-lbl {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #1e293b;
+}
+.kalinga-form-row input,
+.kalinga-form-row select,
+.kalinga-form-row textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.kalinga-btn {
+  background: #0369a1;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.kalinga-cls-shift-bar {
+  background: #fef08a;
+  color: #713f12;
+  padding: 18px;
+  font-weight: 700;
+  border-bottom: 2px solid #eab308;
+}
+/* Intentional extra bloated CSS rules for baseline contrast comparison (WP-ISS-07) */
+.unused-demo-grid-a, .unused-demo-grid-b, .unused-demo-grid-c { display: block; margin: 0; padding: 0; }

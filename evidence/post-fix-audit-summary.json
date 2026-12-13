@@ -1,0 +1,1573 @@
+{
+  "mode": "post-fix",
+  "auditedAt": "2026-12-09T00:18:04.597Z",
+  "pageUrls": {
+    "home": "http://127.0.0.1:9411/",
+    "about": "http://127.0.0.1:9411/about/",
+    "services": "http://127.0.0.1:9411/services/",
+    "split-ac-repair-servicing": "http://127.0.0.1:9411/services/split-ac-repair-servicing/",
+    "commercial-hvac-amc": "http://127.0.0.1:9411/services/commercial-hvac-amc/",
+    "vrf-ductable-installation": "http://127.0.0.1:9411/services/vrf-ductable-installation/",
+    "cold-storage-maintenance": "http://127.0.0.1:9411/services/cold-storage-maintenance/",
+    "service-areas": "http://127.0.0.1:9411/service-areas/",
+    "khordha": "http://127.0.0.1:9411/service-areas/khordha/",
+    "bhubaneswar": "http://127.0.0.1:9411/service-areas/bhubaneswar/",
+    "cuttack": "http://127.0.0.1:9411/service-areas/cuttack/",
+    "monsoon-ac-maintenance-checklist": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/",
+    "contact": "http://127.0.0.1:9411/contact/",
+    "privacy-policy": "http://127.0.0.1:9411/privacy-policy/"
+  },
+  "startup": {
+    "startupElapsedMs": 18011,
+    "listeners": [
+      {
+        "LocalAddress": "127.0.0.1",
+        "LocalPort": 9411,
+        "OwningProcess": 8632
+      }
+    ],
+    "nonLoopbackProbes": [
+      {
+        "host": "192.168.29.28",
+        "port": 9411,
+        "reachable": false,
+        "code": "ECONNREFUSED"
+      },
+      {
+        "host": "172.29.112.1",
+        "port": 9411,
+        "reachable": false,
+        "code": "ECONNREFUSED"
+      },
+      {
+        "host": "::1",
+        "port": 9411,
+        "reachable": false,
+        "code": "ECONNREFUSED"
+      }
+    ],
+    "warmRoot": {
+      "initialStatus": 302,
+      "finalStatus": 200,
+      "elapsedMs": 2602
+    }
+  },
+  "httpProbes": {
+    "routeChecks": {
+      "home": {
+        "url": "http://127.0.0.1:9411/",
+        "status": 200,
+        "cacheHeaderFirst": "HIT",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1532,
+        "elapsedFirstMs": 375,
+        "elapsedSecondMs": 392
+      },
+      "about": {
+        "url": "http://127.0.0.1:9411/about/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/about/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1498,
+        "elapsedFirstMs": 1954,
+        "elapsedSecondMs": 464
+      },
+      "services": {
+        "url": "http://127.0.0.1:9411/services/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/services/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1518,
+        "elapsedFirstMs": 2807,
+        "elapsedSecondMs": 95
+      },
+      "split-ac-repair-servicing": {
+        "url": "http://127.0.0.1:9411/services/split-ac-repair-servicing/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/services/split-ac-repair-servicing/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1718,
+        "elapsedFirstMs": 2106,
+        "elapsedSecondMs": 105
+      },
+      "commercial-hvac-amc": {
+        "url": "http://127.0.0.1:9411/services/commercial-hvac-amc/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/services/commercial-hvac-amc/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 2460,
+        "elapsedFirstMs": 2006,
+        "elapsedSecondMs": 86
+      },
+      "vrf-ductable-installation": {
+        "url": "http://127.0.0.1:9411/services/vrf-ductable-installation/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/services/vrf-ductable-installation/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1352,
+        "elapsedFirstMs": 1736,
+        "elapsedSecondMs": 84
+      },
+      "cold-storage-maintenance": {
+        "url": "http://127.0.0.1:9411/services/cold-storage-maintenance/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/services/cold-storage-maintenance/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1358,
+        "elapsedFirstMs": 1712,
+        "elapsedSecondMs": 88
+      },
+      "service-areas": {
+        "url": "http://127.0.0.1:9411/service-areas/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/service-areas/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 895,
+        "elapsedFirstMs": 2191,
+        "elapsedSecondMs": 92
+      },
+      "khordha": {
+        "url": "http://127.0.0.1:9411/service-areas/khordha/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/service-areas/khordha/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1137,
+        "elapsedFirstMs": 1909,
+        "elapsedSecondMs": 99
+      },
+      "bhubaneswar": {
+        "url": "http://127.0.0.1:9411/service-areas/bhubaneswar/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/service-areas/bhubaneswar/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1116,
+        "elapsedFirstMs": 1830,
+        "elapsedSecondMs": 90
+      },
+      "cuttack": {
+        "url": "http://127.0.0.1:9411/service-areas/cuttack/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/service-areas/cuttack/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1124,
+        "elapsedFirstMs": 1960,
+        "elapsedSecondMs": 94
+      },
+      "monsoon-ac-maintenance-checklist": {
+        "url": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1565,
+        "elapsedFirstMs": 1799,
+        "elapsedSecondMs": 90
+      },
+      "contact": {
+        "url": "http://127.0.0.1:9411/contact/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/contact/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 929,
+        "elapsedFirstMs": 1765,
+        "elapsedSecondMs": 105
+      },
+      "privacy-policy": {
+        "url": "http://127.0.0.1:9411/privacy-policy/",
+        "status": 200,
+        "cacheHeaderFirst": "MISS",
+        "cacheHeaderSecond": "HIT",
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/privacy-policy/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1610,
+        "elapsedFirstMs": 2126,
+        "elapsedSecondMs": 91
+      }
+    },
+    "legacyRedirectCheck": {
+      "path": "/ac-repair-old/",
+      "status": 301,
+      "location": "http://127.0.0.1:9411/services/split-ac-repair-servicing/"
+    },
+    "guidePrefixRedirectCheck": {
+      "path": "/monsoon-ac-maintenance-checklist/",
+      "status": 301,
+      "location": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/"
+    },
+    "trailingSlashServicesCheck": {
+      "path": "/services",
+      "status": 301,
+      "location": "http://127.0.0.1:9411/services/"
+    },
+    "missingProbes": {
+      "/nonexistent-demo-probe/": {
+        "status": 404,
+        "location": null,
+        "xRobotsTag": "noindex, follow",
+        "metaRobots": "noindex,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+      },
+      "/retired-hvac-offer/": {
+        "status": 404,
+        "location": null,
+        "xRobotsTag": "noindex, follow",
+        "metaRobots": "noindex,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+      },
+      "/random-missing-page-check/": {
+        "status": 404,
+        "location": null,
+        "xRobotsTag": "noindex, follow",
+        "metaRobots": "noindex,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+      }
+    },
+    "archiveProbes": {
+      "authorArchive": {
+        "status": 301,
+        "location": "http://127.0.0.1:9411/author/admin/",
+        "xRobotsTag": "noindex, follow",
+        "metaRobots": null,
+        "bodySnippet": ""
+      },
+      "attachmentPage": {
+        "status": 301,
+        "location": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/hero-hvac-baseline-heavy.png",
+        "xRobotsTag": "noindex, follow",
+        "metaRobots": null,
+        "bodySnippet": ""
+      },
+      "tagArchive": {
+        "status": 200,
+        "location": null,
+        "xRobotsTag": "noindex, follow",
+        "metaRobots": "noindex,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "bodySnippet": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\n<!-- The SEO Framework by Sybre Waaije"
+      },
+      "robotsTxt": {
+        "status": 200,
+        "location": null,
+        "xRobotsTag": "noindex",
+        "metaRobots": null,
+        "bodySnippet": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nAllow: /\n\nUser-agent: OAI-SearchBot\nUser-agent: Claude-SearchBot\nUser-agent: PerplexityBot\nUser-agent: Googlebot\nUser-agent: Bingbot\nUser-agent: Applebot\nDisallow: /wp-admin/\nAllow: /\n\nUser-agent: GPTBot\nUser-agent: CCBot\nUser-agent: Google-Extended\nUser-agent: ClaudeBot\nUser-agent: Applebot-Extended\nUser-agent: Amazonbot\nUser-agent: Meta-ExternalAgent\nUser-agent: FacebookBot\nDisallow: /\n\nSitemap: http://127.0.0.1:9411/wp-sitemap.xml\n"
+      }
+    }
+  },
+  "rankx": {
+    "pages": {
+      "home": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/",
+        "title": "Kalinga Climate & Cooling Care | AC & HVAC (Bhubaneswar)",
+        "description": "Simulated HVAC service covering split AC repair, commercial AMC, VRF installation, and cold rooms across Bhubaneswar, Khordha, and Cuttack, Odisha.",
+        "canonical": "http://127.0.0.1:9411/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 309,
+        "chars": 2478,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "services": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/services/",
+        "title": "HVAC & AC Services Hub | Split AC, AMC, VRF & Cold Rooms",
+        "description": "Compare split AC repair, commercial AMC, VRF ductable installation, and cold storage maintenance across Khordha, Bhubaneswar, and Cuttack.",
+        "canonical": "http://127.0.0.1:9411/services/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 312,
+        "chars": 2444,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "CollectionPage",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "split-ac-repair-servicing": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/services/split-ac-repair-servicing/",
+        "title": "Split & Inverter AC Repair & Servicing | Kalinga Cooling",
+        "description": "Split and inverter AC diagnostic servicing: wet-jet coil wash, drain flushing, nitrogen leak check, and electrical load testing across Odisha.",
+        "canonical": "http://127.0.0.1:9411/services/split-ac-repair-servicing/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 356,
+        "chars": 2676,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "Service",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "commercial-hvac-amc": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/services/commercial-hvac-amc/",
+        "title": "Commercial HVAC & Office AMC Plans | Kalinga Cooling Care",
+        "description": "Structured preventive commercial HVAC Annual Maintenance Contracts covering cassette ACs, packaged units, server-room cooling, and quarterly logbook audits.",
+        "canonical": "http://127.0.0.1:9411/services/commercial-hvac-amc/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 428,
+        "chars": 3390,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "Service",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "khordha": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/service-areas/khordha/",
+        "title": "AC & Cold Storage Servicing in Khordha | Kalinga Cooling",
+        "description": "Local AC servicing, inverter voltage-trip diagnostics, and cold-room maintenance scenarios tailored for Khordha homes and highway estates.",
+        "canonical": "http://127.0.0.1:9411/service-areas/khordha/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 266,
+        "chars": 2095,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "Service",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "bhubaneswar": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/service-areas/bhubaneswar/",
+        "title": "AC Repair & Commercial VRF AMC in Bhubaneswar | Kalinga",
+        "description": "Dedicated apartment split AC care, office VRF commissioning, and medical-clinic ductable AMC scenarios across Bhubaneswar neighborhoods.",
+        "canonical": "http://127.0.0.1:9411/service-areas/bhubaneswar/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 265,
+        "chars": 2074,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "Service",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "cuttack": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/service-areas/cuttack/",
+        "title": "AC Repair, Showrooms & Chillers in Cuttack | Kalinga Care",
+        "description": "Local HVAC service workflows for Cuttack retail showrooms, dense older-neighborhood homes, clinics, and agricultural cold storage depots.",
+        "canonical": "http://127.0.0.1:9411/service-areas/cuttack/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 270,
+        "chars": 2090,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "Service",
+          "WebPage",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "monsoon-ac-maintenance-checklist": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/",
+        "title": "Monsoon AC Maintenance Checklist | Coastal Odisha Guide",
+        "description": "Practical step-by-step monsoon AC care guide covering Dry Mode settings, drain pipe algae flushing, outdoor bracket rust checks, and lightning surge safety.",
+        "canonical": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 350,
+        "chars": 2543,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "TechArticle",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "contact": {
+        "exitCode": 0,
+        "url": "http://127.0.0.1:9411/contact/",
+        "title": "Request HVAC Inspection & AMC Visit | Kalinga Cooling (Demo)",
+        "description": "Controlled localhost demonstration booking form with four streamlined required fields, duplicate-submit protection, and privacy consent controls.",
+        "canonical": "http://127.0.0.1:9411/contact/",
+        "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "ogImage": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-og-image.png",
+        "words": 251,
+        "chars": 1887,
+        "h1Count": 1,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "City",
+          "ContactPage",
+          "HVACBusiness",
+          "ListItem",
+          "PostalAddress",
+          "WebSite"
+        ],
+        "counts": {
+          "error": 0,
+          "warn": 0,
+          "info": 4
+        },
+        "findingRules": [
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      }
+    },
+    "crawlSite": {
+      "exitCode": 0,
+      "summary": "0 error(s), 0 warning(s), 0 info",
+      "findings": []
+    },
+    "wpSitemap": {
+      "exitCode": 0,
+      "summary": "0 error(s), 0 warning(s), 0 info",
+      "findings": []
+    },
+    "tsfSitemap": {
+      "exitCode": 0,
+      "summary": "0 error(s), 0 warning(s), 1 info",
+      "findings": [
+        {
+          "level": "info",
+          "rule": "sitemap-redirect",
+          "message": "http://127.0.0.1:9411/sitemap.xml redirected to http://127.0.0.1:9411/wp-sitemap.xml; list the final URL in robots.txt and Search Console"
+        }
+      ]
+    },
+    "crawlersLive": {
+      "exitCode": 0,
+      "summary": "0 error(s), 0 warning(s), 12 info",
+      "findings": [
+        {
+          "level": "info",
+          "rule": "control-token-set",
+          "message": "Google-Extended is disallowed (its own group, rule \"disallow: /\"). Blocking Google-Extended does not remove a site from AI Overviews. Search Console's Search generative AI setting does, and so do snippet controls and noindex."
+        },
+        {
+          "level": "info",
+          "rule": "fallback-group",
+          "message": "Google-CloudVertexBot has no group of its own and follows the Googlebot group. Documented by Google: the crawler answers to both Google-CloudVertexBot and Googlebot, so with no group of its own it follows the Googlebot group."
+        },
+        {
+          "level": "info",
+          "rule": "fallback-group",
+          "message": "Amzn-SearchBot has no group of its own and follows the Googlebot group. Amazon does not say which search bots it means. This checker uses the Googlebot group when one exists, then the Bingbot group, then the * group, so treat a fallback verdict as an inference from Amazon's wording."
+        },
+        {
+          "level": "info",
+          "rule": "control-token-set",
+          "message": "Applebot-Extended is disallowed (its own group, rule \"disallow: /\"). Apple: \"Webpages that disallow Applebot-Extended can still be included in search results.\" To keep content out of AI-generated answers in Siri and Search, Apple points to the nosnippet meta tag instead."
+        },
+        {
+          "level": "info",
+          "rule": "training-bots-blocked",
+          "message": "5 training crawler(s) disallowed from /: GPTBot, ClaudeBot, meta-externalagent, Amazonbot, CCBot. Opting out of training is a choice, not a fault, and does not remove the site from those vendors' search bots."
+        },
+        {
+          "level": "info",
+          "rule": "robots-not-enforced",
+          "message": "GPTBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+        },
+        {
+          "level": "info",
+          "rule": "robots-not-enforced",
+          "message": "ClaudeBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+        },
+        {
+          "level": "info",
+          "rule": "robots-not-enforced",
+          "message": "meta-externalagent: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+        },
+        {
+          "level": "info",
+          "rule": "robots-not-enforced",
+          "message": "Amazonbot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+        },
+        {
+          "level": "info",
+          "rule": "robots-not-enforced",
+          "message": "CCBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+        },
+        {
+          "level": "info",
+          "rule": "probe-caveat",
+          "message": "probes send each crawler's user agent from this machine's IP. Sites that verify crawlers by IP or reverse DNS can treat a probe differently from the real crawler."
+        },
+        {
+          "level": "info",
+          "rule": "llms-txt",
+          "message": "no /llms.txt (HTTP 404). Not a fault: no major AI search engine documents using it, and Google says it neither helps nor hurts Search."
+        }
+      ]
+    },
+    "gscAnalysisExitCode": null
+  },
+  "playwright": {
+    "templates": {
+      "home": {
+        "url": "http://127.0.0.1:9411/",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Kalinga Climate & Cooling Care \u2014 Local HVAC & AC Service"
+          ],
+          "renderedMainChars": 1492,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "HVACBusiness",
+                    "@id": "http://127.0.0.1:9411/#organization",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Simulated local HVAC, AC repair, commercial AMC, VRF installation, and cold storage maintenance demonstration covering Bhubaneswar, Khordha, and Cuttack, Odisha.",
+                    "url": "http://127.0.0.1:9411/",
+                    "telephone": "+91 00000 00001",
+                    "email": "service@kalinga-cooling.invalid",
+                    "address": {
+                      "@type": "PostalAddress",
+                      "addressLocality": "Khordha",
+                      "addressRegion": "Odisha",
+                      "addressCountry": "IN"
+                    },
+                    "areaServed": [
+                      {
+                        "@type": "City",
+                        "name": "Khordha"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Bhubaneswar"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Cuttack"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#website",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "publisher": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "WebPage",
+                    "@id": "http://127.0.0.1:9411/#webpage",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate &amp; Cooling Care | AC &amp; HVAC (Bhubaneswar)",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#website"
+                    },
+                    "about": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "BreadcrumbList",
+                    "@id": "http://127.0.0.1:9411/#breadcrumb",
+                    "itemListElement": [
+                      {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "http://127.0.0.1:9411/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "axeViolations": [],
+          "axePasses": 23
+        },
+        "mobile": {
+          "overflowPx": 0,
+          "axeViolations": [],
+          "axePasses": 23
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "services": {
+        "url": "http://127.0.0.1:9411/services/",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "HVAC & Cooling Services Hub"
+          ],
+          "renderedMainChars": 1342,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "HVACBusiness",
+                    "@id": "http://127.0.0.1:9411/#organization",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Simulated local HVAC, AC repair, commercial AMC, VRF installation, and cold storage maintenance demonstration covering Bhubaneswar, Khordha, and Cuttack, Odisha.",
+                    "url": "http://127.0.0.1:9411/",
+                    "telephone": "+91 00000 00001",
+                    "email": "service@kalinga-cooling.invalid",
+                    "address": {
+                      "@type": "PostalAddress",
+                      "addressLocality": "Khordha",
+                      "addressRegion": "Odisha",
+                      "addressCountry": "IN"
+                    },
+                    "areaServed": [
+                      {
+                        "@type": "City",
+                        "name": "Khordha"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Bhubaneswar"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Cuttack"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#website",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "publisher": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "CollectionPage",
+                    "@id": "http://127.0.0.1:9411/services/#webpage",
+                    "url": "http://127.0.0.1:9411/services/",
+                    "name": "HVAC &amp; AC Services Hub | Split AC, AMC, VRF &amp; Cold Rooms",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#website"
+                    },
+                    "about": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "BreadcrumbList",
+                    "@id": "http://127.0.0.1:9411/services/#breadcrumb",
+                    "itemListElement": [
+                      {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "http://127.0.0.1:9411/"
+                      },
+                      {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "HVAC &amp; Cooling Services Hub",
+                        "item": "http://127.0.0.1:9411/services/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "axeViolations": [],
+          "axePasses": 24
+        },
+        "mobile": {
+          "overflowPx": 0,
+          "axeViolations": [],
+          "axePasses": 24
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "commercial-hvac-amc": {
+        "url": "http://127.0.0.1:9411/services/commercial-hvac-amc/",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Commercial HVAC & Office AMC"
+          ],
+          "renderedMainChars": 2138,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "HVACBusiness",
+                    "@id": "http://127.0.0.1:9411/#organization",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Simulated local HVAC, AC repair, commercial AMC, VRF installation, and cold storage maintenance demonstration covering Bhubaneswar, Khordha, and Cuttack, Odisha.",
+                    "url": "http://127.0.0.1:9411/",
+                    "telephone": "+91 00000 00001",
+                    "email": "service@kalinga-cooling.invalid",
+                    "address": {
+                      "@type": "PostalAddress",
+                      "addressLocality": "Khordha",
+                      "addressRegion": "Odisha",
+                      "addressCountry": "IN"
+                    },
+                    "areaServed": [
+                      {
+                        "@type": "City",
+                        "name": "Khordha"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Bhubaneswar"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Cuttack"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#website",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "publisher": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "WebPage",
+                    "@id": "http://127.0.0.1:9411/services/commercial-hvac-amc/#webpage",
+                    "url": "http://127.0.0.1:9411/services/commercial-hvac-amc/",
+                    "name": "Commercial HVAC &amp; Office AMC Plans | Kalinga Cooling Care",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#website"
+                    },
+                    "about": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "BreadcrumbList",
+                    "@id": "http://127.0.0.1:9411/services/commercial-hvac-amc/#breadcrumb",
+                    "itemListElement": [
+                      {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "http://127.0.0.1:9411/"
+                      },
+                      {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "HVAC &amp; Cooling Services Hub",
+                        "item": "http://127.0.0.1:9411/services/"
+                      },
+                      {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Commercial HVAC &amp; Office AMC",
+                        "item": "http://127.0.0.1:9411/services/commercial-hvac-amc/"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "Service",
+                    "@id": "http://127.0.0.1:9411/services/commercial-hvac-amc/#service",
+                    "serviceType": "Commercial HVAC &amp; Office AMC",
+                    "provider": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    },
+                    "areaServed": [
+                      "Khordha",
+                      "Bhubaneswar",
+                      "Cuttack"
+                    ],
+                    "url": "http://127.0.0.1:9411/services/commercial-hvac-amc/"
+                  }
+                ]
+              }
+            }
+          ],
+          "axeViolations": [],
+          "axePasses": 26
+        },
+        "mobile": {
+          "overflowPx": 0,
+          "axeViolations": [],
+          "axePasses": 27
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "service-areas": {
+        "url": "http://127.0.0.1:9411/service-areas/",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Service Areas Overview \u2014 Odisha"
+          ],
+          "renderedMainChars": 879,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "HVACBusiness",
+                    "@id": "http://127.0.0.1:9411/#organization",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Simulated local HVAC, AC repair, commercial AMC, VRF installation, and cold storage maintenance demonstration covering Bhubaneswar, Khordha, and Cuttack, Odisha.",
+                    "url": "http://127.0.0.1:9411/",
+                    "telephone": "+91 00000 00001",
+                    "email": "service@kalinga-cooling.invalid",
+                    "address": {
+                      "@type": "PostalAddress",
+                      "addressLocality": "Khordha",
+                      "addressRegion": "Odisha",
+                      "addressCountry": "IN"
+                    },
+                    "areaServed": [
+                      {
+                        "@type": "City",
+                        "name": "Khordha"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Bhubaneswar"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Cuttack"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#website",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "publisher": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "CollectionPage",
+                    "@id": "http://127.0.0.1:9411/service-areas/#webpage",
+                    "url": "http://127.0.0.1:9411/service-areas/",
+                    "name": "HVAC &amp; AC Service Areas | Khordha, Bhubaneswar &amp; Cuttack",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#website"
+                    },
+                    "about": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "BreadcrumbList",
+                    "@id": "http://127.0.0.1:9411/service-areas/#breadcrumb",
+                    "itemListElement": [
+                      {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "http://127.0.0.1:9411/"
+                      },
+                      {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Service Areas Overview \u2014 Odisha",
+                        "item": "http://127.0.0.1:9411/service-areas/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "axeViolations": [],
+          "axePasses": 23
+        },
+        "mobile": {
+          "overflowPx": 0,
+          "axeViolations": [],
+          "axePasses": 23
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "contact": {
+        "url": "http://127.0.0.1:9411/contact/",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Request Inspection & Booking"
+          ],
+          "renderedMainChars": 904,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "HVACBusiness",
+                    "@id": "http://127.0.0.1:9411/#organization",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Simulated local HVAC, AC repair, commercial AMC, VRF installation, and cold storage maintenance demonstration covering Bhubaneswar, Khordha, and Cuttack, Odisha.",
+                    "url": "http://127.0.0.1:9411/",
+                    "telephone": "+91 00000 00001",
+                    "email": "service@kalinga-cooling.invalid",
+                    "address": {
+                      "@type": "PostalAddress",
+                      "addressLocality": "Khordha",
+                      "addressRegion": "Odisha",
+                      "addressCountry": "IN"
+                    },
+                    "areaServed": [
+                      {
+                        "@type": "City",
+                        "name": "Khordha"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Bhubaneswar"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Cuttack"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#website",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "publisher": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "ContactPage",
+                    "@id": "http://127.0.0.1:9411/contact/#webpage",
+                    "url": "http://127.0.0.1:9411/contact/",
+                    "name": "Request HVAC Inspection &amp; AMC Visit | Kalinga Cooling (Demo)",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#website"
+                    },
+                    "about": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "BreadcrumbList",
+                    "@id": "http://127.0.0.1:9411/contact/#breadcrumb",
+                    "itemListElement": [
+                      {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "http://127.0.0.1:9411/"
+                      },
+                      {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Request Inspection &amp; Booking",
+                        "item": "http://127.0.0.1:9411/contact/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "axeViolations": [],
+          "axePasses": 26
+        },
+        "mobile": {
+          "overflowPx": 0,
+          "axeViolations": [],
+          "axePasses": 26
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "monsoon-ac-maintenance-checklist": {
+        "url": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Monsoon AC Maintenance Checklist"
+          ],
+          "renderedMainChars": 1367,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "HVACBusiness",
+                    "@id": "http://127.0.0.1:9411/#organization",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Simulated local HVAC, AC repair, commercial AMC, VRF installation, and cold storage maintenance demonstration covering Bhubaneswar, Khordha, and Cuttack, Odisha.",
+                    "url": "http://127.0.0.1:9411/",
+                    "telephone": "+91 00000 00001",
+                    "email": "service@kalinga-cooling.invalid",
+                    "address": {
+                      "@type": "PostalAddress",
+                      "addressLocality": "Khordha",
+                      "addressRegion": "Odisha",
+                      "addressCountry": "IN"
+                    },
+                    "areaServed": [
+                      {
+                        "@type": "City",
+                        "name": "Khordha"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Bhubaneswar"
+                      },
+                      {
+                        "@type": "City",
+                        "name": "Cuttack"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#website",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "publisher": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "TechArticle",
+                    "@id": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/#webpage",
+                    "url": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/",
+                    "name": "Monsoon AC Maintenance Checklist | Coastal Odisha Guide",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#website"
+                    },
+                    "about": {
+                      "@id": "http://127.0.0.1:9411/#organization"
+                    }
+                  },
+                  {
+                    "@type": "BreadcrumbList",
+                    "@id": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/#breadcrumb",
+                    "itemListElement": [
+                      {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "http://127.0.0.1:9411/"
+                      },
+                      {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Monsoon AC Maintenance Checklist",
+                        "item": "http://127.0.0.1:9411/guides/monsoon-ac-maintenance-checklist/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "axeViolations": [],
+          "axePasses": 24
+        },
+        "mobile": {
+          "overflowPx": 0,
+          "axeViolations": [],
+          "axePasses": 24
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      }
+    },
+    "screenshots": {
+      "home_desktop": "post-fix-home-desktop.png (internal path scrubbed)",
+      "home_mobile": "post-fix-home-mobile.png (internal path scrubbed)",
+      "services_desktop": "post-fix-services-desktop.png (internal path scrubbed)",
+      "services_mobile": "post-fix-services-mobile.png (internal path scrubbed)",
+      "commercial-hvac-amc_desktop": "post-fix-amc-desktop.png (internal path scrubbed)",
+      "commercial-hvac-amc_mobile": "post-fix-amc-mobile.png (internal path scrubbed)",
+      "contact_desktop": "post-fix-contact-desktop.png (internal path scrubbed)",
+      "contact_mobile": "post-fix-contact-mobile.png (internal path scrubbed)",
+      "wp_admin_pages": "post-fix-wp-admin-pages.png (internal path scrubbed)",
+      "wp_block_editor": "post-fix-wp-block-editor.png (internal path scrubbed)"
+    },
+    "consentAndPii": {
+      "testedUrl": "http://127.0.0.1:9411/?utm_source=demo&email=visitor@example.invalid&token=secret123",
+      "preConsentCookiesCount": 0,
+      "preConsentCollectRequests": 0,
+      "preConsentRawPayload": null,
+      "acceptResults": {
+        "bannerVisible": true,
+        "cookieSet": true,
+        "collectCount": 1,
+        "scrubbedDl": "http://127.0.0.1:9411/?utm_source=demo",
+        "leaksEmailOrToken": false,
+        "preservesUtm": true
+      },
+      "withdrawResults": {
+        "cookiesRemaining": 0,
+        "consentStorage": "denied"
+      }
+    },
+    "contactFormE2E": {
+      "requiredFieldsCount": 4,
+      "allInputsHaveLabelFor": true,
+      "invalidEnquiryPostCount": 0,
+      "invalidStatus": "Please fix the highlighted required fields before submitting.",
+      "simulated502LeadEvents": 0,
+      "simulated502Status": "Could not complete request (HTTP 502). No booking or analytics lead was recorded.",
+      "doubleClickEnquiryPosts": 1,
+      "doubleClickLeadEvents": 1,
+      "finalFormStatus": "Controlled local booking logged (Ref: SIM-20261209001956-845). No external email was sent."
+    },
+    "wpAdminRegression": {
+      "adminLoginPassed": true,
+      "adminHeading": "Dashboard",
+      "prettyPermalinksChecked": true,
+      "adminPagesListed": 14,
+      "blockEditorLoaded": true,
+      "tsfAdminHeading": "SEO Settings"
+    }
+  },
+  "rawVsDomAmc": {
+    "rawMainChars": 2460,
+    "renderedMainChars": 2138,
+    "jsOnlyHiddenDelta": -322
+  },
+  "lighthouse": {
+    "mobileHome": {
+      "runs": [
+        {
+          "exitCode": 0,
+          "durationMs": 14722,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 1002,
+            "lcpMs": 1214,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 1040,
+            "ttfbMs": 90
+          },
+          "robotsTxtAuditScore": 1,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 14962,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 887,
+            "lcpMs": 1108,
+            "cls": 0,
+            "tbtMs": 89,
+            "speedIndexMs": 1343,
+            "ttfbMs": 101
+          },
+          "robotsTxtAuditScore": 1,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 14921,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 1024,
+            "lcpMs": 1217,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 1457,
+            "ttfbMs": 120
+          },
+          "robotsTxtAuditScore": 1,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 1,
+          "stderrSnippet": ""
+        }
+      ],
+      "medians": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcpMs": 1002,
+        "lcpMs": 1214,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1343,
+        "ttfbMs": 101
+      }
+    },
+    "desktopHome": {
+      "runs": [
+        {
+          "exitCode": 0,
+          "durationMs": 14224,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 270,
+            "lcpMs": 306,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 476,
+            "ttfbMs": 93
+          },
+          "robotsTxtAuditScore": 1,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 14563,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 275,
+            "lcpMs": 301,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 570,
+            "ttfbMs": 116
+          },
+          "robotsTxtAuditScore": 1,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 1,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 14496,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "fcpMs": 273,
+            "lcpMs": 312,
+            "cls": 0,
+            "tbtMs": 0,
+            "speedIndexMs": 551,
+            "ttfbMs": 142
+          },
+          "robotsTxtAuditScore": 1,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 1,
+          "stderrSnippet": ""
+        }
+      ],
+      "medians": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcpMs": 273,
+        "lcpMs": 306,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 551,
+        "ttfbMs": 116
+      }
+    },
+    "mobileSplitAcSpotCheck": {
+      "exitCode": 0,
+      "durationMs": 14118,
+      "runtimeError": null,
+      "runWarnings": [],
+      "categories": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "fcpMs": 956,
+        "lcpMs": 1058,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 956,
+        "ttfbMs": 84
+      },
+      "robotsTxtAuditScore": 1,
+      "metaDescAuditScore": 1,
+      "listAuditScore": 1,
+      "stderrSnippet": ""
+    }
+  },
+  "peakMemory": {
+    "procCount": 2,
+    "workingSetMB": 1278.47,
+    "privateMB": 1773.41,
+    "hostFreeRamMB": 4253.7
+  },
+  "cleanup": {
+    "port9411ListenersAfter": 0,
+    "playgroundProcsAfter": 0
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "verifiedAt": "2026-12-09T00:24:51.181Z",
+  "finalBackup": {
+    "zipPath": "demo-01-final-v2.zip (internal path scrubbed)",
+    "manifestPath": "demo-01-final-v2.sha256 (internal path scrubbed)",
+    "fileCount": 970,
+    "bytes": 19020977,
+    "mb": 18.14,
+    "sha256": "7be02a644c3205e39fc98036dbd7db3f936a805b5dc34fe46ee1a9b179091f11"
+  },
+  "restoreDrill": {
+    "passed": true,
+    "dbSha256Match": true,
+    "originalSqliteSha256": "d1a1d1afa49ec0c8099e791c7f59a84e6ca8a0b2750f01da4dc1d5ca9690aca5",
+    "restoredSqliteSha256": "d1a1d1afa49ec0c8099e791c7f59a84e6ca8a0b2750f01da4dc1d5ca9690aca5",
+    "routesVerified200": 14,
+    "robotsStatus": 200,
+    "wpSitemapStatus": 200,
+    "legacyRedirectStatus": 301,
+    "legacyRedirectLocation": "http://127.0.0.1:9411/services/split-ac-repair-servicing/",
+    "notFoundStatus": 404,
+    "rankxHome": {
+      "exitCode": 0,
+      "summary": "0 error(s), 0 warning(s), 4 info",
+      "types": [
+        "BreadcrumbList",
+        "City",
+        "HVACBusiness",
+        "ListItem",
+        "PostalAddress",
+        "WebPage",
+        "WebSite"
+      ],
+      "title": "Kalinga Climate & Cooling Care | AC & HVAC (Bhubaneswar)"
+    },
+    "rankxAmc": {
+      "exitCode": 0,
+      "summary": "0 error(s), 0 warning(s), 4 info",
+      "types": [
+        "BreadcrumbList",
+        "City",
+        "HVACBusiness",
+        "ListItem",
+        "PostalAddress",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "title": "Commercial HVAC & Office AMC Plans | Kalinga Cooling Care"
+    },
+    "disposableDirRemoved": true
+  },
+  "blueprintDrill": {
+    "passed": true,
+    "blueprintFile": "blueprint-final-v2.json (internal path scrubbed)",
+    "pagesSeeded": 14,
+    "restPagesCount": 14,
+    "homeStatus": 200,
+    "cuttackStatus": 200,
+    "rankxHome": {
+      "exitCode": 0,
+      "summary": "0 error(s), 0 warning(s), 4 info",
+      "types": [
+        "BreadcrumbList",
+        "City",
+        "HVACBusiness",
+        "ListItem",
+        "PostalAddress",
+        "WebPage",
+        "WebSite"
+      ],
+      "title": "Kalinga Climate & Cooling Care | AC & HVAC (Bhubaneswar)"
+    },
+    "disposableDirRemoved": true
+  },
+  "port9411ListenersAfter": 0
+}

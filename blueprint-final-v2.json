@@ -1,0 +1,34 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "7.2"
+  },
+  "landingPage": "/",
+  "features": {
+    "networking": false
+  },
+  "siteOptions": {
+    "blogname": "Kalinga Climate & Cooling Care",
+    "blogdescription": "Fictional Local HVAC & AC Service Demonstration",
+    "blog_public": "1"
+  },
+  "steps": [
+    {
+      "step": "activatePlugin",
+      "pluginPath": "autodescription/autodescription.php"
+    },
+    {
+      "step": "activatePlugin",
+      "pluginPath": "kalinga-demo-core/kalinga-demo-core.php"
+    },
+    {
+      "step": "activateTheme",
+      "themeFolderName": "kalinga-cooling-child"
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-content/uploads/kalinga-demo-seed/wp-seed-runner.php'; $res = kalinga_apply_demo_state('remediated', '/wordpress/wp-content/uploads/kalinga-demo-seed/pages-catalog.json'); file_put_contents('/wordpress/wp-content/uploads/kalinga-demo-seed/rebuild-result.json', json_encode($res, JSON_PRETTY_PRINT));"
+    }
+  ]
+}

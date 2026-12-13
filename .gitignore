@@ -1,0 +1,7 @@
+wp-site/
+tools/
+backups/
+*.sqlite
+*.zip
+*.log
+node_modules/

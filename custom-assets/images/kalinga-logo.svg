@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48" role="img" aria-label="Kalinga Climate and Cooling Care logo">
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#0B2545"/>
+  <path d="M22 11v26M11 24h22M14.5 16.5l15 15M29.5 16.5l-15 15" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="22" cy="24" r="4" fill="#F8FAFC"/>
+  <text x="52" y="23" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" font-weight="700" fill="#0B2545">Kalinga Climate</text>
+  <text x="52" y="38" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#0369A1">&amp; Cooling Care (Demo)</text>
+</svg>

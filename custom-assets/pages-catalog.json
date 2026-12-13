@@ -1,0 +1,469 @@
+{
+  "brand": {
+    "name": "Kalinga Climate & Cooling Care",
+    "shortName": "Kalinga Cooling (Demo)",
+    "tagline": "Fictional Local HVAC & AC Service Demonstration",
+    "email": "service@kalinga-cooling.invalid",
+    "phoneDisplay": "+91 00000 00001",
+    "phoneTel": "+910000000001",
+    "driftedBaselinePhone": "+91 00000 99999",
+    "serviceRegion": "Khordha, Bhubaneswar, and Cuttack, Odisha, India"
+  },
+  "pages": [
+    {
+      "key": "home",
+      "slug": "home",
+      "parentSlug": null,
+      "path": "/",
+      "title": "Kalinga Climate & Cooling Care — AC Repair, Servicing & HVAC Maintenance",
+      "schemaType": "WebPage",
+      "postModified": "2026-12-08 10:15:00",
+      "baseline": {
+        "tsfTitle": "Home | Kalinga Climate & Cooling Care",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "Kalinga Climate & Cooling Care | AC & HVAC (Bhubaneswar)",
+        "tsfDescription": "Simulated HVAC service covering split AC repair, commercial AMC, VRF installation, and cold rooms across Bhubaneswar, Khordha, and Cuttack, Odisha."
+      },
+      "summary": "Kalinga Climate & Cooling Care (fictional demonstration business) showcases structured HVAC, split AC repair, VRF ductable installation, and commercial chiller AMC servicing workflows for homes and offices across Bhubaneswar, Khordha, and Cuttack, Odisha.",
+      "shortcode": "[kalinga_home_showcase]"
+    },
+    {
+      "key": "about",
+      "slug": "about",
+      "parentSlug": null,
+      "path": "/about/",
+      "title": "About Kalinga Climate & Cooling Care (Demo)",
+      "schemaType": "AboutPage",
+      "postModified": "2026-12-03 14:20:00",
+      "baseline": {
+        "tsfTitle": "About Us - Kalinga Climate & Cooling Care",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "About Kalinga Climate & Cooling Care | Local HVAC Demo",
+        "tsfDescription": "Learn how this fictional cooling service scenario aligns brand entity data, inspection standards, and regional clarity across Odisha."
+      },
+      "summary": "This About page documents the simulated operating model of Kalinga Climate & Cooling Care—intentionally created with clearly marked demonstration contact placeholders (+91 00000 00001 and service@kalinga-cooling.invalid) and zero fabricated customer reviews or legal registrations.",
+      "sections": [
+        {
+          "heading": "Service Delivery Philosophy (Fictional Scenario)",
+          "paragraphs": [
+            "Every diagnostic visit in this simulated local business scenario follows a repeatable mechanical inspection sheet: static airflow velocity check, evaporator coil cleaning assessment, refrigerant suction pressure logging, drain pan sanitizing, and electrical capacitor load verification.",
+            "Instead of hiding technical terms or quoting unverified emergency promises, pages publish transparent inspection steps so residential homeowners and facility managers in Bhubaneswar, Khordha, and Cuttack know what each visit covers before requesting an inspection."
+          ]
+        },
+        {
+          "heading": "Entity & Contact Accuracy Standards",
+          "paragraphs": [
+            "In real client SEO and GEO engagements, search engines and AI assistants cross-check a company's brand name, phone number, email address, and service region across visible text, structured data (@graph JSON-LD), and verified external listings. All facts on this localhost site match one canonical source and exclude unverified claims."
+          ]
+        }
+      ],
+      "links": [
+        { "label": "Explore HVAC & Cooling Services", "path": "/services/" },
+        { "label": "View Service Areas Across Odisha", "path": "/service-areas/" },
+        { "label": "Request a Simulated Inspection", "path": "/contact/" }
+      ]
+    },
+    {
+      "key": "services",
+      "slug": "services",
+      "parentSlug": null,
+      "path": "/services/",
+      "title": "HVAC & Cooling Services Hub",
+      "schemaType": "CollectionPage",
+      "postModified": "2026-12-06 09:40:00",
+      "baseline": {
+        "tsfTitle": "Services - Kalinga Climate & Cooling Care",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "HVAC & AC Services Hub | Split AC, AMC, VRF & Cold Rooms",
+        "tsfDescription": "Compare split AC repair, commercial AMC, VRF ductable installation, and cold storage maintenance across Khordha, Bhubaneswar, and Cuttack."
+      },
+      "summary": "Our core cooling services cover residential split and inverter AC servicing, annual office HVAC maintenance contracts, multi-zone VRF and ductable installations, and temperature-critical cold storage chiller care in Khordha, Bhubaneswar, and Cuttack.",
+      "shortcode": "[kalinga_services_hub]"
+    },
+    {
+      "key": "split-ac-repair-servicing",
+      "slug": "split-ac-repair-servicing",
+      "parentSlug": "services",
+      "path": "/services/split-ac-repair-servicing/",
+      "title": "Split & Inverter AC Repair & Servicing",
+      "schemaType": "Service",
+      "serviceName": "Split & Inverter AC Repair & Servicing",
+      "postModified": "2026-12-07 11:05:00",
+      "baseline": {
+        "tsfTitle": "Split & Inverter AC Repair & Servicing | Kalinga",
+        "tsfDescription": "AC repair page."
+      },
+      "remediated": {
+        "tsfTitle": "Split & Inverter AC Repair & Servicing | Kalinga Cooling",
+        "tsfDescription": "Split and inverter AC diagnostic servicing: wet-jet coil wash, drain flushing, nitrogen leak check, and electrical load testing across Odisha."
+      },
+      "summary": "Split and inverter AC servicing includes indoor blower and evaporator coil cleaning, high-pressure condenser washing, condensate drain clearing, PCB and thermistor fault testing, and pressure-tested refrigerant inspection for 1-ton to 2.5-ton units.",
+      "sections": [
+        {
+          "heading": "What a Standard Split AC Inspection Covers",
+          "bullets": [
+            "Pre-service temperature delta measurement (supply air vs return air differential).",
+            "Foam-assisted indoor fin wash with waterproof service jacket and vacuum drain flush.",
+            "Outdoor condenser fins washing and compressor ampere draw measurement.",
+            "Flaring and nitrogen pressure leak check before recommending any refrigerant top-up."
+          ]
+        },
+        {
+          "heading": "Common Inverter AC Faults Addressed",
+          "paragraphs": [
+            "Frequent tripping during Odisha summer peak voltages, uneven cooling after dusty seasons, clogged condensate lines causing indoor wall dripping during coastal humidity, and outdoor fan capacitor fatigue are diagnosed systematically without unnecessary compressor replacements."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How often should split AC systems be serviced in coastal Odisha humidity?",
+          "a": "In this local maintenance model, heavily used residential bedrooms benefit from preventive wet-jet cleaning every 4 to 6 months—especially pre-summer and post-monsoon—to prevent biological buildup in drain trays and fins."
+        },
+        {
+          "q": "Do you add refrigerant gas without checking for leaks first?",
+          "a": "No. Sealing the flare joint, capillary bend, or pin-hole coil leak and holding a dry nitrogen pressure test precedes any refrigerant charging step."
+        }
+      ],
+      "links": [
+        { "label": "Monsoon AC Maintenance Checklist", "path": "/guides/monsoon-ac-maintenance-checklist/" },
+        { "label": "Book AC Service in Bhubaneswar", "path": "/service-areas/bhubaneswar/" },
+        { "label": "Request Split AC Inspection", "path": "/contact/" }
+      ]
+    },
+    {
+      "key": "commercial-hvac-amc",
+      "slug": "commercial-hvac-amc",
+      "parentSlug": "services",
+      "path": "/services/commercial-hvac-amc/",
+      "title": "Commercial HVAC & Office AMC",
+      "schemaType": "Service",
+      "serviceName": "Commercial HVAC & Office Annual Maintenance Contract",
+      "postModified": "2026-12-07 16:30:00",
+      "baseline": {
+        "tsfTitle": "Commercial HVAC & Office AMC",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "Commercial HVAC & Office AMC Plans | Kalinga Cooling Care",
+        "tsfDescription": "Structured preventive commercial HVAC Annual Maintenance Contracts covering cassette ACs, packaged units, server-room cooling, and quarterly logbook audits."
+      },
+      "summary": "Commercial HVAC Annual Maintenance Contracts (AMC) give offices, clinics, retail floors, and educational campuses scheduled quarterly preventive servicing, seasonal pre-summer overhauls, coil descaling, electrical thermal checks, and priority breakdown logs.",
+      "shortcode": "[kalinga_commercial_amc]"
+    },
+    {
+      "key": "vrf-ductable-installation",
+      "slug": "vrf-ductable-installation",
+      "parentSlug": "services",
+      "path": "/services/vrf-ductable-installation/",
+      "title": "VRF & Ductable Cooling Installation",
+      "schemaType": "Service",
+      "serviceName": "VRF & Ductable Cooling System Installation",
+      "postModified": "2026-12-01 12:15:00",
+      "baseline": {
+        "tsfTitle": "VRF Installation",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "VRF & Ductable AC Installation | Load Sizing & Testing",
+        "tsfDescription": "VRF and ductable HVAC installation workflows covering heat-load sizing, copper header brazing, triple evacuation, and airflow balancing."
+      },
+      "summary": "VRF (Variable Refrigerant Flow) and ductable split installations pair room-by-room cooling load calculations with nitrogen-purged copper brazing, insulated GI duct fabrication, static pressure balancing, and triple-vacuum commissioning.",
+      "sections": [
+        {
+          "heading": "Commissioning & Pipework Standards",
+          "bullets": [
+            "Heat-load sizing accounting for west-facing glazing, occupancy density, and fresh-air damper intake.",
+            "Dry nitrogen purging inside copper headers during brazing to eliminate internal carbon scale.",
+            "24-hour standing pressure test followed by deep micron vacuum gauge check prior to startup."
+          ]
+        },
+        {
+          "heading": "Post-Commissioning Support",
+          "paragraphs": [
+            "Following commissioning, multi-cassette office floors and showrooms transition directly into scheduled Commercial HVAC AMC checklists so filters, motorized dampers, and inverter boards remain documented year-round."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When should a facility choose VRF over individual split ACs?",
+          "a": "Multi-room offices, banquet halls, and clinics with limited outdoor balcony facade space or varying part-load occupancy often benefit from centralized VRF heat-recovery or inverter variable-capacity control."
+        }
+      ],
+      "links": [
+        { "label": "Ongoing Commercial HVAC AMC", "path": "/services/commercial-hvac-amc/" },
+        { "label": "Industrial & Office Service in Cuttack", "path": "/service-areas/cuttack/" },
+        { "label": "Schedule Site Load Assessment", "path": "/contact/" }
+      ]
+    },
+    {
+      "key": "cold-storage-maintenance",
+      "slug": "cold-storage-maintenance",
+      "parentSlug": "services",
+      "path": "/services/cold-storage-maintenance/",
+      "title": "Cold Storage & Chiller Maintenance",
+      "schemaType": "Service",
+      "serviceName": "Cold Storage & Chiller Preventive Maintenance",
+      "postModified": "2026-12-02 15:45:00",
+      "baseline": {
+        "tsfTitle": "Cold Storage & Chiller Maintenance",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "Cold Storage & Chiller Maintenance | Odisha HVAC Care",
+        "tsfDescription": "Preventive walk-in chiller maintenance, condenser descaling, defrost timer verification, and magnetic gasket seal audits in Khordha and Cuttack."
+      },
+      "summary": "Cold storage and walk-in chiller maintenance protects temperature-sensitive produce, dairy, and clinical stock through condenser descaling, superheat calibration, defrost cycle testing, door heater inspection, and gasket thermal seal audits.",
+      "sections": [
+        {
+          "heading": "Cold-Room Reliability Inspection Points",
+          "bullets": [
+            "Evaporator fan ice-bridging prevention and electric defrost heater timer calibration.",
+            "Door magnetic gasket light-leak check and strip-curtain integrity review.",
+            "Compressor oil level sight-glass verification and high-pressure cutout switch testing."
+          ]
+        },
+        {
+          "heading": "Regional Cold-Chain Coverage",
+          "paragraphs": [
+            "Designed for storage depots along industrial corridors connecting Khordha estates, Bhubaneswar distribution hubs, and Cuttack warehouse zones where ambient afternoon heat spikes condenser head pressure."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why does cold-room frosting reduce cooling even while the compressor runs continuously?",
+          "a": "Excess evaporator frost blocks airflow across the coil fins, starving suction heat absorption and raising energy draw. Inspecting defrost termination thermostats, drain line heaters, and door gasket infiltration resolves repeated icing."
+        }
+      ],
+      "links": [
+        { "label": "Khordha Industrial Estate Coverage", "path": "/service-areas/khordha/" },
+        { "label": "Cuttack Warehouse & Commercial Care", "path": "/service-areas/cuttack/" },
+        { "label": "Request Chiller Audit", "path": "/contact/" }
+      ]
+    },
+    {
+      "key": "service-areas",
+      "slug": "service-areas",
+      "parentSlug": null,
+      "path": "/service-areas/",
+      "title": "Service Areas Overview — Odisha",
+      "schemaType": "CollectionPage",
+      "postModified": "2026-12-04 10:10:00",
+      "baseline": {
+        "tsfTitle": "Service Areas Overview",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "HVAC & AC Service Areas | Khordha, Bhubaneswar & Cuttack",
+        "tsfDescription": "Dedicated local AC repair, commercial AMC, and cold storage maintenance pages covering Khordha, Bhubaneswar, and Cuttack without duplicate doorway fluff."
+      },
+      "summary": "Kalinga Climate & Cooling Care models regional HVAC dispatch and preventive maintenance coverage across Khordha, Bhubaneswar, and Cuttack, tailored to distinct residential, commercial IT-campus, and warehouse climate profiles.",
+      "shortcode": "[kalinga_areas_hub]"
+    },
+    {
+      "key": "khordha",
+      "slug": "khordha",
+      "parentSlug": "service-areas",
+      "path": "/service-areas/khordha/",
+      "title": "AC & Cooling Service in Khordha",
+      "schemaType": "Service",
+      "serviceName": "AC & Cooling Service in Khordha, Odisha",
+      "postModified": "2026-12-05 13:00:00",
+      "baseline": {
+        "tsfTitle": "AC Repair Service in Odisha | Kalinga Climate & Cooling Care",
+        "tsfDescription": "Best AC service and cooling maintenance in Odisha for homes and offices."
+      },
+      "remediated": {
+        "tsfTitle": "AC & Cold Storage Servicing in Khordha | Kalinga Cooling",
+        "tsfDescription": "Local AC servicing, inverter voltage-trip diagnostics, and cold-room maintenance scenarios tailored for Khordha homes and highway estates."
+      },
+      "summary": "Serving Khordha residential colonies, educational hostels, and industrial estate utility rooms with split AC wet servicing, voltage-related PCB diagnostics, and walk-in chiller preventive maintenance.",
+      "sections": [
+        {
+          "heading": "Khordha Climate & Usage Profile",
+          "paragraphs": [
+            "Khordha units frequently experience high ambient dry summer heat combined with afternoon feeder voltage fluctuations. Preventive checklists prioritize outdoor condenser fin clearing, heavy-duty earthing checks, and clean stabilizer load ratings.",
+            "Surrounding logistics warehouses and small food-processing chambers along the Khordha highway corridor also rely on quarterly condenser descaling and gasket replacement before peak May temperatures."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which HVAC services are prioritized in the Khordha service-area plan?",
+          "a": "Residential split AC overhauls, hostel packaged-unit servicing, and light industrial cold-storage preventive checklists."
+        }
+      ],
+      "links": [
+        { "label": "Split & Inverter AC Repair", "path": "/services/split-ac-repair-servicing/" },
+        { "label": "Cold Storage & Chiller Maintenance", "path": "/services/cold-storage-maintenance/" },
+        { "label": "All Odisha Service Areas", "path": "/service-areas/" }
+      ]
+    },
+    {
+      "key": "bhubaneswar",
+      "slug": "bhubaneswar",
+      "parentSlug": "service-areas",
+      "path": "/service-areas/bhubaneswar/",
+      "title": "AC & Cooling Service in Bhubaneswar",
+      "schemaType": "Service",
+      "serviceName": "AC & Commercial HVAC Service in Bhubaneswar",
+      "postModified": "2026-12-05 17:45:00",
+      "baseline": {
+        "tsfTitle": "AC Repair Service in Odisha | Kalinga Climate & Cooling Care",
+        "tsfDescription": "Best AC service and cooling maintenance in Odisha for homes and offices."
+      },
+      "remediated": {
+        "tsfTitle": "AC Repair & Commercial VRF AMC in Bhubaneswar | Kalinga",
+        "tsfDescription": "Dedicated apartment split AC care, office VRF commissioning, and medical-clinic ductable AMC scenarios across Bhubaneswar neighborhoods."
+      },
+      "summary": "Structured split AC maintenance, cassette AC wet servicing, and VRF commercial AMC schedules for Bhubaneswar residential apartments, coaching institutes, IT offices, and diagnostic clinics.",
+      "sections": [
+        {
+          "heading": "Bhubaneswar Residential & Office Cooling Focus",
+          "paragraphs": [
+            "High-rise apartment clusters across Patia, Jayadev Vihar, Khandagiri, and Saheed Nagar rely on compact balcony condenser clearance and clean condensate drain routing that keeps exterior walls dry.",
+            "For commercial workspaces and diagnostic labs, quarterly VRF filter servicing, precision server-room standby checks, and documented maintenance logbooks prevent midday cooling interruptions."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can commercial offices in Bhubaneswar schedule non-business-hour servicing?",
+          "a": "In this commercial AMC structure, routine filter washing and condenser cleanings are scheduled around office hours with advance slot confirmation."
+        }
+      ],
+      "links": [
+        { "label": "Commercial HVAC & Office AMC", "path": "/services/commercial-hvac-amc/" },
+        { "label": "VRF & Ductable Installation", "path": "/services/vrf-ductable-installation/" },
+        { "label": "Monsoon AC Care Guide", "path": "/guides/monsoon-ac-maintenance-checklist/" }
+      ]
+    },
+    {
+      "key": "cuttack",
+      "slug": "cuttack",
+      "parentSlug": "service-areas",
+      "path": "/service-areas/cuttack/",
+      "title": "AC & Cooling Service in Cuttack",
+      "schemaType": "Service",
+      "serviceName": "AC, Ductable & Cold-Room Maintenance in Cuttack",
+      "postModified": "2026-12-06 14:15:00",
+      "baseline": {
+        "tsfTitle": "AC & Cooling Service in Cuttack | Kalinga Climate",
+        "tsfDescription": "Cuttack cooling maintenance."
+      },
+      "remediated": {
+        "tsfTitle": "AC Repair, Showrooms & Chillers in Cuttack | Kalinga Care",
+        "tsfDescription": "Local HVAC service workflows for Cuttack retail showrooms, dense older-neighborhood homes, clinics, and agricultural cold storage depots."
+      },
+      "summary": "Focused cooling maintenance for Cuttack multi-floor retail showrooms, riverside humid homes, nursing homes, and wholesale market cold-storage units requiring moisture control and drain-line anti-clog care.",
+      "sections": [
+        {
+          "heading": "Cuttack Commercial & High-Humidity Maintenance",
+          "paragraphs": [
+            "Dense retail lanes in Badambadi, Choudhury Bazar, and College Square often house cassette and ductable AC units exposed to high street dust and extended daily operating hours.",
+            "Proximity to Mahanadi moisture corridors increases monsoon algae growth in indoor drain pans—making pre-monsoon chemical drain flushing and fresh-air intake damper filtration essential."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What makes Cuttack showroom HVAC servicing different from residential work?",
+          "a": "Higher hourly dust loads require monthly return-air filter checks, coil chemical neutralization, and high-clearance outdoor fan servicing rather than annual-only cleanings."
+        }
+      ],
+      "links": [
+        { "label": "Commercial HVAC AMC Details", "path": "/services/commercial-hvac-amc/" },
+        { "label": "Cold Storage Chiller Maintenance", "path": "/services/cold-storage-maintenance/" },
+        { "label": "Book a Cuttack Inspection", "path": "/contact/" }
+      ]
+    },
+    {
+      "key": "monsoon-ac-maintenance-checklist",
+      "slug": "monsoon-ac-maintenance-checklist",
+      "parentSlug": null,
+      "path": "/guides/monsoon-ac-maintenance-checklist/",
+      "title": "Monsoon AC Maintenance Checklist",
+      "schemaType": "TechArticle",
+      "postModified": "2026-12-07 09:00:00",
+      "baseline": {
+        "tsfTitle": "Monsoon AC Maintenance Checklist",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "Monsoon AC Maintenance Checklist | Coastal Odisha Guide",
+        "tsfDescription": "Practical step-by-step monsoon AC care guide covering Dry Mode settings, drain pipe algae flushing, outdoor bracket rust checks, and lightning surge safety."
+      },
+      "summary": "Coastal Odisha monsoon humidity places heavy latent moisture load on split and inverter ACs. Using this 7-step seasonal maintenance checklist prevents indoor water leakage, unpleasant coil odors, and outdoor PCB storm damage.",
+      "shortcode": "[kalinga_monsoon_guide]"
+    },
+    {
+      "key": "contact",
+      "slug": "contact",
+      "parentSlug": null,
+      "path": "/contact/",
+      "title": "Request Inspection & Booking",
+      "schemaType": "ContactPage",
+      "postModified": "2026-12-08 08:30:00",
+      "baseline": {
+        "tsfTitle": "Contact Us - Kalinga Climate & Cooling Care",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "Request HVAC Inspection & AMC Visit | Kalinga Cooling (Demo)",
+        "tsfDescription": "Controlled localhost demonstration booking form with four streamlined required fields, duplicate-submit protection, and privacy consent controls."
+      },
+      "summary": "Use the controlled local booking form below to simulate a split AC inspection, VRF load estimate, or commercial AMC enquiry across Bhubaneswar, Khordha, and Cuttack. No real external emails or personal data are transmitted.",
+      "shortcode": "[kalinga_contact_form]"
+    },
+    {
+      "key": "privacy-policy",
+      "slug": "privacy-policy",
+      "parentSlug": null,
+      "path": "/privacy-policy/",
+      "title": "Privacy & Enquiry Notice",
+      "schemaType": "WebPage",
+      "postModified": "2026-12-07 18:10:00",
+      "baseline": {
+        "tsfTitle": "Privacy Policy",
+        "tsfDescription": ""
+      },
+      "remediated": {
+        "tsfTitle": "Privacy & Cookie Consent Notice | Kalinga Cooling (Demo)",
+        "tsfDescription": "Transparent localhost demonstration notice explaining opt-in analytics controls, URL query parameter scrubbing, and local offline form simulation storage."
+      },
+      "summary": "This Privacy & Enquiry Notice documents how this localhost WordPress simulation gates mock analytics behind explicit visitor opt-in, strips sensitive query parameters (email, token, phone) before simulated events, and stores synthetic form submissions strictly locally.",
+      "sections": [
+        {
+          "heading": "1. Controlled Demonstration & Zero External Transmission",
+          "paragraphs": [
+            "Kalinga Climate & Cooling Care is a fictional local demonstration running strictly on 127.0.0.1 under WordPress Playground. Submissions sent through the /contact/ form are validated and recorded locally inside the isolated WordPress SQLite database solely for functional and duplicate-submission verification. No external SMTP servers, webhooks, CRMs, or third-party trackers receive data."
+          ]
+        },
+        {
+          "heading": "2. Opt-In Consent Gate & Cookie Withdrawal",
+          "paragraphs": [
+            "Before you click Accept Analytics on the cookie notice, zero non-essential tracking scripts load, zero _ga_demo cookies are written, and zero mock analytics events fire. Choosing Essential Only or clicking Cookie Preferences in the footer immediately sets preference to denied, deletes any _ga_demo cookies, and suppresses telemetry calls."
+          ]
+        },
+        {
+          "heading": "3. URL Query Parameter Scrubbing",
+          "paragraphs": [
+            "If a visitor arrives via a link containing sensitive query parameters such as ?email=... or ?token=..., the client-side telemetry wrapper strips personal/credential query keys before forming simulated analytics payloads while retaining standard marketing attribution parameters such as utm_source and utm_campaign."
+          ]
+        }
+      ],
+      "links": [
+        { "label": "Open Controlled Booking Form", "path": "/contact/" },
+        { "label": "Return to Home", "path": "/" }
+      ]
+    }
+  ]
+}

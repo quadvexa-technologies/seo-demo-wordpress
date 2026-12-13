@@ -1,0 +1,1612 @@
+{
+  "mode": "baseline",
+  "auditedAt": "2026-12-08T23:52:43.595Z",
+  "pageUrls": {
+    "home": "http://127.0.0.1:9411/",
+    "about": "http://127.0.0.1:9411/?page_id=13",
+    "services": "http://127.0.0.1:9411/?page_id=14",
+    "split-ac-repair-servicing": "http://127.0.0.1:9411/?page_id=15",
+    "commercial-hvac-amc": "http://127.0.0.1:9411/?page_id=16",
+    "vrf-ductable-installation": "http://127.0.0.1:9411/?page_id=17",
+    "cold-storage-maintenance": "http://127.0.0.1:9411/?page_id=18",
+    "service-areas": "http://127.0.0.1:9411/?page_id=19",
+    "khordha": "http://127.0.0.1:9411/?page_id=20",
+    "bhubaneswar": "http://127.0.0.1:9411/?page_id=21",
+    "cuttack": "http://127.0.0.1:9411/?page_id=22",
+    "monsoon-ac-maintenance-checklist": "http://127.0.0.1:9411/?page_id=23",
+    "contact": "http://127.0.0.1:9411/?page_id=24",
+    "privacy-policy": "http://127.0.0.1:9411/?page_id=25"
+  },
+  "startup": {
+    "startupElapsedMs": 20767,
+    "listeners": [
+      {
+        "LocalAddress": "127.0.0.1",
+        "LocalPort": 9411,
+        "OwningProcess": 13932
+      }
+    ],
+    "nonLoopbackProbes": [
+      {
+        "host": "192.168.29.28",
+        "port": 9411,
+        "reachable": false,
+        "code": "ECONNREFUSED"
+      },
+      {
+        "host": "172.29.112.1",
+        "port": 9411,
+        "reachable": false,
+        "code": "ECONNREFUSED"
+      },
+      {
+        "host": "::1",
+        "port": 9411,
+        "reachable": false,
+        "code": "ECONNREFUSED"
+      }
+    ],
+    "warmRoot": {
+      "initialStatus": 302,
+      "finalStatus": 200,
+      "elapsedMs": 2994
+    }
+  },
+  "httpProbes": {
+    "routeChecks": {
+      "home": {
+        "url": "http://127.0.0.1:9411/",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1137,
+        "elapsedFirstMs": 2214,
+        "elapsedSecondMs": 2224
+      },
+      "about": {
+        "url": "http://127.0.0.1:9411/?page_id=13",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=13",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1443,
+        "elapsedFirstMs": 2156,
+        "elapsedSecondMs": 2363
+      },
+      "services": {
+        "url": "http://127.0.0.1:9411/?page_id=14",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=14",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 883,
+        "elapsedFirstMs": 1890,
+        "elapsedSecondMs": 2215
+      },
+      "split-ac-repair-servicing": {
+        "url": "http://127.0.0.1:9411/?page_id=15",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=15",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1630,
+        "elapsedFirstMs": 3224,
+        "elapsedSecondMs": 2622
+      },
+      "commercial-hvac-amc": {
+        "url": "http://127.0.0.1:9411/?page_id=16",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=16",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 337,
+        "elapsedFirstMs": 2333,
+        "elapsedSecondMs": 2039
+      },
+      "vrf-ductable-installation": {
+        "url": "http://127.0.0.1:9411/?page_id=17",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=17",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1228,
+        "elapsedFirstMs": 2446,
+        "elapsedSecondMs": 1961
+      },
+      "cold-storage-maintenance": {
+        "url": "http://127.0.0.1:9411/?page_id=18",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=18",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1238,
+        "elapsedFirstMs": 2267,
+        "elapsedSecondMs": 2349
+      },
+      "service-areas": {
+        "url": "http://127.0.0.1:9411/?page_id=19",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=19",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 572,
+        "elapsedFirstMs": 2092,
+        "elapsedSecondMs": 2188
+      },
+      "khordha": {
+        "url": "http://127.0.0.1:9411/?page_id=20",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=20",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1060,
+        "elapsedFirstMs": 2006,
+        "elapsedSecondMs": 2165
+      },
+      "bhubaneswar": {
+        "url": "http://127.0.0.1:9411/?page_id=21",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=21",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1035,
+        "elapsedFirstMs": 2735,
+        "elapsedSecondMs": 2359
+      },
+      "cuttack": {
+        "url": "http://127.0.0.1:9411/?page_id=22",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=22",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1047,
+        "elapsedFirstMs": 2190,
+        "elapsedSecondMs": 1838
+      },
+      "monsoon-ac-maintenance-checklist": {
+        "url": "http://127.0.0.1:9411/?page_id=23",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=23",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1047,
+        "elapsedFirstMs": 1968,
+        "elapsedSecondMs": 2739
+      },
+      "contact": {
+        "url": "http://127.0.0.1:9411/?page_id=24",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=24",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 483,
+        "elapsedFirstMs": 2232,
+        "elapsedSecondMs": 2319
+      },
+      "privacy-policy": {
+        "url": "http://127.0.0.1:9411/?page_id=25",
+        "status": 200,
+        "cacheHeaderFirst": null,
+        "cacheHeaderSecond": null,
+        "xRobotsTag": null,
+        "canonical": "http://127.0.0.1:9411/?page_id=25",
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "rawMainChars": 1574,
+        "elapsedFirstMs": 2028,
+        "elapsedSecondMs": 1968
+      }
+    },
+    "legacyRedirectCheck": {
+      "path": "/ac-repair-old/",
+      "status": 200,
+      "location": null
+    },
+    "guidePrefixRedirectCheck": {
+      "path": "/monsoon-ac-maintenance-checklist/",
+      "status": 200,
+      "location": null
+    },
+    "trailingSlashServicesCheck": {
+      "path": "/services",
+      "status": 301,
+      "location": "http://127.0.0.1:9411/services/"
+    },
+    "missingProbes": {
+      "/nonexistent-demo-probe/": {
+        "status": 200,
+        "location": null,
+        "xRobotsTag": null,
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+      },
+      "/retired-hvac-offer/": {
+        "status": 200,
+        "location": null,
+        "xRobotsTag": null,
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+      },
+      "/random-missing-page-check/": {
+        "status": 200,
+        "location": null,
+        "xRobotsTag": null,
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+      }
+    },
+    "archiveProbes": {
+      "authorArchive": {
+        "status": 200,
+        "location": null,
+        "xRobotsTag": null,
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "bodySnippet": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\n<!-- The SEO Framework by Sybre Waaije"
+      },
+      "attachmentPage": {
+        "status": 301,
+        "location": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/hero-hvac-baseline-heavy.png?attachment_id=5",
+        "xRobotsTag": null,
+        "metaRobots": null,
+        "bodySnippet": ""
+      },
+      "tagArchive": {
+        "status": 200,
+        "location": null,
+        "xRobotsTag": null,
+        "metaRobots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+        "bodySnippet": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\n<!-- The SEO Framework by Sybre Waaije"
+      },
+      "robotsTxt": {
+        "status": 301,
+        "location": "http://127.0.0.1:9411/robots.txt/",
+        "xRobotsTag": null,
+        "metaRobots": null,
+        "bodySnippet": ""
+      }
+    }
+  },
+  "rankx": {
+    "pages": {
+      "home": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 1,
+          "info": 5
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:title-length",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "services": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/?page_id=14",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 2,
+          "info": 5
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:heading-levels",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:meta-description-length",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "split-ac-repair-servicing": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/?page_id=15",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 1,
+          "info": 5
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:meta-description-length",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "commercial-hvac-amc": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/?page_id=16",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 1,
+          "info": 4
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "khordha": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/?page_id=20",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 1,
+          "info": 4
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "bhubaneswar": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/?page_id=21",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 1,
+          "info": 4
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "cuttack": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/?page_id=22",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 1,
+          "info": 5
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:meta-description-length",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "monsoon-ac-maintenance-checklist": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/?page_id=23",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 1,
+          "info": 4
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      },
+      "contact": {
+        "exitCode": 1,
+        "url": "http://127.0.0.1:9411/?page_id=24",
+        "title": null,
+        "description": null,
+        "canonical": null,
+        "robots": null,
+        "words": null,
+        "chars": null,
+        "h1Count": null,
+        "jsonLdErrors": 0,
+        "jsonLdCount": 0,
+        "counts": {
+          "error": 1,
+          "warn": 1,
+          "info": 4
+        },
+        "findingRules": [
+          "error:json-ld-parse",
+          "warn:img-dimensions",
+          "info:server-text",
+          "info:canonical",
+          "info:json-ld-types",
+          "info:answer-first"
+        ]
+      }
+    },
+    "crawlSite": {
+      "exitCode": 0,
+      "summary": "0 error(s), 2 warning(s), 0 info, 1 NOT checked",
+      "findings": [
+        {
+          "level": "warn",
+          "rule": "duplicate-title",
+          "message": "2 indexable pages share the title \"AC Repair Service in Odisha | Kalinga Climate & Cooling Care\": http://127.0.0.1:9411/?page_id=20, http://127.0.0.1:9411/?page_id=21",
+          "affects": 2,
+          "urls": [
+            "http://127.0.0.1:9411/?page_id=20",
+            "http://127.0.0.1:9411/?page_id=21"
+          ]
+        },
+        {
+          "level": "warn",
+          "rule": "duplicate-description",
+          "message": "2 indexable pages share the description \"Best AC service and cooling maintenance in Odisha for homes and offices.\": http://127.0.0.1:9411/?page_id=20, http://127.0.0.1:9411/?page_id=21",
+          "affects": 2,
+          "urls": [
+            "http://127.0.0.1:9411/?page_id=20",
+            "http://127.0.0.1:9411/?page_id=21"
+          ]
+        },
+        {
+          "level": "not-checked",
+          "rule": "sitemap-coverage",
+          "message": "no sitemap was read, so pages missing from it and sitemap URLs nothing links to were not checked",
+          "affects": 0,
+          "urls": []
+        }
+      ]
+    },
+    "wpSitemap": {
+      "exitCode": 1,
+      "summary": "1 error(s), 0 warning(s), 1 info",
+      "findings": [
+        {
+          "level": "error",
+          "rule": "sitemap-format",
+          "message": "http://127.0.0.1:9411/wp-sitemap.xml is not a sitemap: not a <urlset> or <sitemapindex>, not an RSS or Atom feed, and not a text file of one URL per line"
+        },
+        {
+          "level": "info",
+          "rule": "sitemap-redirect",
+          "message": "http://127.0.0.1:9411/wp-sitemap.xml redirected to http://127.0.0.1:9411/wp-sitemap.xml/; list the final URL in robots.txt and Search Console"
+        }
+      ]
+    },
+    "tsfSitemap": null,
+    "crawlersLive": {
+      "exitCode": 0,
+      "summary": "0 error(s), 13 warning(s), 2 info",
+      "findings": [
+        {
+          "level": "warn",
+          "rule": "robots-is-html",
+          "message": "robots.txt answered 200 with an HTML page. Crawlers parse it as robots.txt, find no valid lines, and apply no rules."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 1 \"<!DOCTYPE html>\" (no colon): Google reads it as \"<!doctype: html>\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 2 \"<html lang=\"en-US\">\" (no colon): Google reads it as \"<html: lang=\"en-US\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 32 \"<style id=\"wp-img-auto-sizes-contain-inline-css\">\" (no colon): Google reads it as \"<style: id=\"wp-img-auto-sizes-contain-inline-css\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 36 \"<style id=\"wp-block-paragraph-inline-css\">\" (no colon): Google reads it as \"<style: id=\"wp-block-paragraph-inline-css\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 40 \"<style id=\"wp-block-post-content-inline-css\">\" (no colon): Google reads it as \"<style: id=\"wp-block-post-content-inline-css\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 44 \"<style id=\"wp-block-group-inline-css\">\" (no colon): Google reads it as \"<style: id=\"wp-block-group-inline-css\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 48 \"<style id=\"wp-emoji-styles-inline-css\">\" (no colon): Google reads it as \"<style: id=\"wp-emoji-styles-inline-css\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 63 \"<style id=\"wp-block-library-inline-css\">\" (no colon): Google reads it as \"<style: id=\"wp-block-library-inline-css\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 67 \"<style id=\"global-styles-inline-css\">\" (no colon): Google reads it as \"<style: id=\"global-styles-inline-css\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "line 71 \"<style id=\"wp-block-template-skip-link-inline-css\">\" (no colon): Google reads it as \"<style: id=\"wp-block-template-skip-link-inline-css\">\", but RFC 9309 does not, and other crawlers may ignore it. Write the field name exactly, followed by a colon."
+        },
+        {
+          "level": "warn",
+          "rule": "robots-typo",
+          "message": "and 7 more misspelt or colon-less line(s)"
+        },
+        {
+          "level": "warn",
+          "rule": "llms-txt",
+          "message": "/llms.txt answered 200 with an HTML page, probably a catch-all route. If you publish an llms.txt, serve it as text; if you do not, a 404 is more honest."
+        },
+        {
+          "level": "info",
+          "rule": "robots-redirect",
+          "message": "robots.txt redirected (301) to http://127.0.0.1:9411/robots.txt/; crawlers follow up to five redirects and apply the rules they find there"
+        },
+        {
+          "level": "info",
+          "rule": "probe-caveat",
+          "message": "probes send each crawler's user agent from this machine's IP. Sites that verify crawlers by IP or reverse DNS can treat a probe differently from the real crawler."
+        }
+      ]
+    },
+    "gscAnalysisExitCode": 0
+  },
+  "playwright": {
+    "templates": {
+      "home": {
+        "url": "http://127.0.0.1:9411/",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Kalinga Climate & Cooling Care \u2014 AC Repair & HVAC Services (Demo)"
+          ],
+          "renderedMainChars": 1109,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#/schema/WebSite",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Fictional Local HVAC & AC Service Demonstration",
+                    "inLanguage": "en-US",
+                    "potentialAction": {
+                      "@type": "SearchAction",
+                      "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "http://127.0.0.1:9411/?s={search_term_string}"
+                      },
+                      "query-input": "required name=search_term_string"
+                    },
+                    "publisher": {
+                      "@id": "http://127.0.0.1:9411/#/schema/Organization"
+                    }
+                  },
+                  {
+                    "@type": "WebPage",
+                    "@id": "http://127.0.0.1:9411/",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Home | Kalinga Climate & Cooling Care - Fictional Local HVAC & AC Service Demonstration",
+                    "description": "Kalinga Climate & Cooling Care (fictional demonstration business) showcases structured HVAC, split AC repair, VRF ductable installation\u2026",
+                    "inLanguage": "en-US",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#/schema/WebSite"
+                    },
+                    "breadcrumb": {
+                      "@type": "BreadcrumbList",
+                      "@id": "http://127.0.0.1:9411/#/schema/BreadcrumbList",
+                      "itemListElement": {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Kalinga Climate & Cooling Care"
+                      }
+                    },
+                    "potentialAction": {
+                      "@type": "ReadAction",
+                      "target": "http://127.0.0.1:9411/"
+                    },
+                    "about": {
+                      "@id": "http://127.0.0.1:9411/#/schema/Organization"
+                    }
+                  },
+                  {
+                    "@type": "Organization",
+                    "@id": "http://127.0.0.1:9411/#/schema/Organization",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "url": "http://127.0.0.1:9411/",
+                    "logo": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-favicon-96.png"
+                  }
+                ]
+              }
+            },
+            {
+              "valid": false,
+              "error": "SyntaxError: Expected ',' or '}' after property value in JSON at position 127 (line 1 column 128)",
+              "snippet": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Kalinga Climate & Cooling Care\",\"telephone\":\"+91 00000 99999\" \"brokenField\""
+            }
+          ],
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 18
+        },
+        "mobile": {
+          "overflowPx": 96,
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 18
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "services": {
+        "url": "http://127.0.0.1:9411/?page_id=14",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "HVAC & Cooling Services Hub"
+          ],
+          "renderedMainChars": 859,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#/schema/WebSite",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Fictional Local HVAC & AC Service Demonstration",
+                    "inLanguage": "en-US",
+                    "potentialAction": {
+                      "@type": "SearchAction",
+                      "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "http://127.0.0.1:9411/?s={search_term_string}"
+                      },
+                      "query-input": "required name=search_term_string"
+                    },
+                    "publisher": {
+                      "@type": "Organization",
+                      "@id": "http://127.0.0.1:9411/#/schema/Organization",
+                      "name": "Kalinga Climate & Cooling Care",
+                      "url": "http://127.0.0.1:9411/",
+                      "logo": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-favicon-96.png"
+                    }
+                  },
+                  {
+                    "@type": "WebPage",
+                    "@id": "http://127.0.0.1:9411/?page_id=14",
+                    "url": "http://127.0.0.1:9411/?page_id=14",
+                    "name": "Services - Kalinga Climate & Cooling Care",
+                    "description": "Our core cooling services cover residential split and inverter AC servicing, annual office HVAC maintenance contracts, multi-zone VRF and ductable installations\u2026",
+                    "inLanguage": "en-US",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#/schema/WebSite"
+                    },
+                    "breadcrumb": {
+                      "@type": "BreadcrumbList",
+                      "@id": "http://127.0.0.1:9411/#/schema/BreadcrumbList",
+                      "itemListElement": [
+                        {
+                          "@type": "ListItem",
+                          "position": 1,
+                          "item": "http://127.0.0.1:9411/",
+                          "name": "Kalinga Climate & Cooling Care"
+                        },
+                        {
+                          "@type": "ListItem",
+                          "position": 2,
+                          "name": "HVAC & Cooling Services Hub"
+                        }
+                      ]
+                    },
+                    "potentialAction": {
+                      "@type": "ReadAction",
+                      "target": "http://127.0.0.1:9411/?page_id=14"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "valid": false,
+              "error": "SyntaxError: Expected ',' or '}' after property value in JSON at position 127 (line 1 column 128)",
+              "snippet": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Kalinga Climate & Cooling Care\",\"telephone\":\"+91 00000 99999\" \"brokenField\""
+            }
+          ],
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 18
+        },
+        "mobile": {
+          "overflowPx": 96,
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 18
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "commercial-hvac-amc": {
+        "url": "http://127.0.0.1:9411/?page_id=16",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Commercial HVAC & Office AMC"
+          ],
+          "renderedMainChars": 1057,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#/schema/WebSite",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Fictional Local HVAC & AC Service Demonstration",
+                    "inLanguage": "en-US",
+                    "potentialAction": {
+                      "@type": "SearchAction",
+                      "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "http://127.0.0.1:9411/?s={search_term_string}"
+                      },
+                      "query-input": "required name=search_term_string"
+                    },
+                    "publisher": {
+                      "@type": "Organization",
+                      "@id": "http://127.0.0.1:9411/#/schema/Organization",
+                      "name": "Kalinga Climate & Cooling Care",
+                      "url": "http://127.0.0.1:9411/",
+                      "logo": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-favicon-96.png"
+                    }
+                  },
+                  {
+                    "@type": "WebPage",
+                    "@id": "http://127.0.0.1:9411/?page_id=16",
+                    "url": "http://127.0.0.1:9411/?page_id=16",
+                    "name": "Commercial HVAC & Office AMC",
+                    "description": "Commercial HVAC Annual Maintenance Contracts (AMC) give offices, clinics, retail floors, and educational campuses scheduled quarterly preventive servicing\u2026",
+                    "inLanguage": "en-US",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#/schema/WebSite"
+                    },
+                    "breadcrumb": {
+                      "@type": "BreadcrumbList",
+                      "@id": "http://127.0.0.1:9411/#/schema/BreadcrumbList",
+                      "itemListElement": [
+                        {
+                          "@type": "ListItem",
+                          "position": 1,
+                          "item": "http://127.0.0.1:9411/",
+                          "name": "Kalinga Climate & Cooling Care"
+                        },
+                        {
+                          "@type": "ListItem",
+                          "position": 2,
+                          "item": "http://127.0.0.1:9411/?page_id=14",
+                          "name": "HVAC & Cooling Services Hub"
+                        },
+                        {
+                          "@type": "ListItem",
+                          "position": 3,
+                          "name": "Commercial HVAC & Office AMC"
+                        }
+                      ]
+                    },
+                    "potentialAction": {
+                      "@type": "ReadAction",
+                      "target": "http://127.0.0.1:9411/?page_id=16"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "valid": false,
+              "error": "SyntaxError: Expected ',' or '}' after property value in JSON at position 127 (line 1 column 128)",
+              "snippet": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Kalinga Climate & Cooling Care\",\"telephone\":\"+91 00000 99999\" \"brokenField\""
+            }
+          ],
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 20
+        },
+        "mobile": {
+          "overflowPx": 386,
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 20
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "service-areas": {
+        "url": "http://127.0.0.1:9411/?page_id=19",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Service Areas Overview \u2014 Odisha"
+          ],
+          "renderedMainChars": 560,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#/schema/WebSite",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Fictional Local HVAC & AC Service Demonstration",
+                    "inLanguage": "en-US",
+                    "potentialAction": {
+                      "@type": "SearchAction",
+                      "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "http://127.0.0.1:9411/?s={search_term_string}"
+                      },
+                      "query-input": "required name=search_term_string"
+                    },
+                    "publisher": {
+                      "@type": "Organization",
+                      "@id": "http://127.0.0.1:9411/#/schema/Organization",
+                      "name": "Kalinga Climate & Cooling Care",
+                      "url": "http://127.0.0.1:9411/",
+                      "logo": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-favicon-96.png"
+                    }
+                  },
+                  {
+                    "@type": "WebPage",
+                    "@id": "http://127.0.0.1:9411/?page_id=19",
+                    "url": "http://127.0.0.1:9411/?page_id=19",
+                    "name": "Service Areas Overview",
+                    "description": "Kalinga Climate & Cooling Care models regional HVAC dispatch and preventive maintenance coverage across Khordha, Bhubaneswar, and Cuttack\u2026",
+                    "inLanguage": "en-US",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#/schema/WebSite"
+                    },
+                    "breadcrumb": {
+                      "@type": "BreadcrumbList",
+                      "@id": "http://127.0.0.1:9411/#/schema/BreadcrumbList",
+                      "itemListElement": [
+                        {
+                          "@type": "ListItem",
+                          "position": 1,
+                          "item": "http://127.0.0.1:9411/",
+                          "name": "Kalinga Climate & Cooling Care"
+                        },
+                        {
+                          "@type": "ListItem",
+                          "position": 2,
+                          "name": "Service Areas Overview \u2014 Odisha"
+                        }
+                      ]
+                    },
+                    "potentialAction": {
+                      "@type": "ReadAction",
+                      "target": "http://127.0.0.1:9411/?page_id=19"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "valid": false,
+              "error": "SyntaxError: Expected ',' or '}' after property value in JSON at position 127 (line 1 column 128)",
+              "snippet": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Kalinga Climate & Cooling Care\",\"telephone\":\"+91 00000 99999\" \"brokenField\""
+            }
+          ],
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 18
+        },
+        "mobile": {
+          "overflowPx": 96,
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 18
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "contact": {
+        "url": "http://127.0.0.1:9411/?page_id=24",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Request Inspection & Booking"
+          ],
+          "renderedMainChars": 479,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#/schema/WebSite",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Fictional Local HVAC & AC Service Demonstration",
+                    "inLanguage": "en-US",
+                    "potentialAction": {
+                      "@type": "SearchAction",
+                      "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "http://127.0.0.1:9411/?s={search_term_string}"
+                      },
+                      "query-input": "required name=search_term_string"
+                    },
+                    "publisher": {
+                      "@type": "Organization",
+                      "@id": "http://127.0.0.1:9411/#/schema/Organization",
+                      "name": "Kalinga Climate & Cooling Care",
+                      "url": "http://127.0.0.1:9411/",
+                      "logo": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-favicon-96.png"
+                    }
+                  },
+                  {
+                    "@type": "WebPage",
+                    "@id": "http://127.0.0.1:9411/?page_id=24",
+                    "url": "http://127.0.0.1:9411/?page_id=24",
+                    "name": "Contact Us - Kalinga Climate & Cooling Care",
+                    "description": "Use the controlled local booking form below to simulate a split AC inspection, VRF load estimate, or commercial AMC enquiry across Bhubaneswar, Khordha\u2026",
+                    "inLanguage": "en-US",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#/schema/WebSite"
+                    },
+                    "breadcrumb": {
+                      "@type": "BreadcrumbList",
+                      "@id": "http://127.0.0.1:9411/#/schema/BreadcrumbList",
+                      "itemListElement": [
+                        {
+                          "@type": "ListItem",
+                          "position": 1,
+                          "item": "http://127.0.0.1:9411/",
+                          "name": "Kalinga Climate & Cooling Care"
+                        },
+                        {
+                          "@type": "ListItem",
+                          "position": 2,
+                          "name": "Request Inspection & Booking"
+                        }
+                      ]
+                    },
+                    "potentialAction": {
+                      "@type": "ReadAction",
+                      "target": "http://127.0.0.1:9411/?page_id=24"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "valid": false,
+              "error": "SyntaxError: Expected ',' or '}' after property value in JSON at position 127 (line 1 column 128)",
+              "snippet": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Kalinga Climate & Cooling Care\",\"telephone\":\"+91 00000 99999\" \"brokenField\""
+            }
+          ],
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            },
+            {
+              "id": "select-name",
+              "impact": "critical",
+              "nodes": 1,
+              "description": "Ensure select element has an accessible name"
+            }
+          ],
+          "axePasses": 21
+        },
+        "mobile": {
+          "overflowPx": 96,
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            },
+            {
+              "id": "select-name",
+              "impact": "critical",
+              "nodes": 1,
+              "description": "Ensure select element has an accessible name"
+            }
+          ],
+          "axePasses": 21
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      },
+      "monsoon-ac-maintenance-checklist": {
+        "url": "http://127.0.0.1:9411/?page_id=23",
+        "httpStatus": 200,
+        "desktop": {
+          "overflowPx": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Monsoon AC Maintenance Checklist"
+          ],
+          "renderedMainChars": 1042,
+          "jsonLdScripts": [
+            {
+              "valid": true,
+              "parsed": {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "WebSite",
+                    "@id": "http://127.0.0.1:9411/#/schema/WebSite",
+                    "url": "http://127.0.0.1:9411/",
+                    "name": "Kalinga Climate & Cooling Care",
+                    "description": "Fictional Local HVAC & AC Service Demonstration",
+                    "inLanguage": "en-US",
+                    "potentialAction": {
+                      "@type": "SearchAction",
+                      "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": "http://127.0.0.1:9411/?s={search_term_string}"
+                      },
+                      "query-input": "required name=search_term_string"
+                    },
+                    "publisher": {
+                      "@type": "Organization",
+                      "@id": "http://127.0.0.1:9411/#/schema/Organization",
+                      "name": "Kalinga Climate & Cooling Care",
+                      "url": "http://127.0.0.1:9411/",
+                      "logo": "http://127.0.0.1:9411/wp-content/uploads/kalinga-demo/kalinga-favicon-96.png"
+                    }
+                  },
+                  {
+                    "@type": "WebPage",
+                    "@id": "http://127.0.0.1:9411/?page_id=23",
+                    "url": "http://127.0.0.1:9411/?page_id=23",
+                    "name": "Monsoon AC Maintenance Checklist",
+                    "description": "Coastal Odisha monsoon humidity places heavy latent moisture load on split and inverter ACs. Using this 7-step seasonal maintenance checklist prevents indoor\u2026",
+                    "inLanguage": "en-US",
+                    "isPartOf": {
+                      "@id": "http://127.0.0.1:9411/#/schema/WebSite"
+                    },
+                    "breadcrumb": {
+                      "@type": "BreadcrumbList",
+                      "@id": "http://127.0.0.1:9411/#/schema/BreadcrumbList",
+                      "itemListElement": [
+                        {
+                          "@type": "ListItem",
+                          "position": 1,
+                          "item": "http://127.0.0.1:9411/",
+                          "name": "Kalinga Climate & Cooling Care"
+                        },
+                        {
+                          "@type": "ListItem",
+                          "position": 2,
+                          "name": "Monsoon AC Maintenance Checklist"
+                        }
+                      ]
+                    },
+                    "potentialAction": {
+                      "@type": "ReadAction",
+                      "target": "http://127.0.0.1:9411/?page_id=23"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "valid": false,
+              "error": "SyntaxError: Expected ',' or '}' after property value in JSON at position 127 (line 1 column 128)",
+              "snippet": "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Kalinga Climate & Cooling Care\",\"telephone\":\"+91 00000 99999\" \"brokenField\""
+            }
+          ],
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 18
+        },
+        "mobile": {
+          "overflowPx": 96,
+          "axeViolations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 12,
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+            },
+            {
+              "id": "list",
+              "impact": "serious",
+              "nodes": 1,
+              "description": "Ensure that lists are structured correctly"
+            }
+          ],
+          "axePasses": 18
+        },
+        "blockedExternalRequests": [],
+        "consoleErrors": []
+      }
+    },
+    "screenshots": {
+      "home_desktop": "baseline-home-desktop.png (internal path scrubbed)",
+      "home_mobile": "baseline-home-mobile.png (internal path scrubbed)",
+      "services_desktop": "baseline-services-desktop.png (internal path scrubbed)",
+      "services_mobile": "baseline-services-mobile.png (internal path scrubbed)",
+      "commercial-hvac-amc_desktop": "baseline-amc-desktop.png (internal path scrubbed)",
+      "commercial-hvac-amc_mobile": "baseline-amc-mobile.png (internal path scrubbed)",
+      "contact_desktop": "baseline-contact-desktop.png (internal path scrubbed)",
+      "contact_mobile": "baseline-contact-mobile.png (internal path scrubbed)"
+    },
+    "consentAndPii": {
+      "testedUrl": "http://127.0.0.1:9411/?utm_source=demo&email=visitor@example.invalid&token=secret123",
+      "preConsentCookiesCount": 1,
+      "preConsentCollectRequests": 1,
+      "preConsentRawPayload": "{\"event\":\"page_view\",\"mode\":\"baseline\",\"measurement_id\":\"G-KALINGADEMO1\",\"dl\":\"http://127.0.0.1:9411/?utm_source=demo&email=visitor@example.invalid&token=secret123\",\"consent_checked\":false}",
+      "acceptResults": null,
+      "withdrawResults": null
+    },
+    "contactFormE2E": {
+      "requiredFieldsCount": 7,
+      "allInputsHaveLabelFor": false,
+      "invalidEnquiryPostCount": 0,
+      "invalidStatus": "Please complete all 7 required fields before submitting.",
+      "simulated502LeadEvents": 0,
+      "simulated502Status": "Submission failed (HTTP error recorded).",
+      "doubleClickEnquiryPosts": 2,
+      "doubleClickLeadEvents": 2,
+      "finalFormStatus": "Simulated baseline request logged locally (Ref: SIM-20261208235706-449)."
+    }
+  },
+  "rawVsDomAmc": {
+    "rawMainChars": 337,
+    "renderedMainChars": 1057,
+    "jsOnlyHiddenDelta": 720
+  },
+  "lighthouse": {
+    "mobileHome": {
+      "runs": [
+        {
+          "exitCode": 0,
+          "durationMs": 22659,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 87,
+            "accessibility": 90,
+            "bestPractices": 100,
+            "seo": 92
+          },
+          "metrics": {
+            "fcpMs": 1360,
+            "lcpMs": 1885,
+            "cls": 0.1399,
+            "tbtMs": 249,
+            "speedIndexMs": 4104,
+            "ttfbMs": 2040
+          },
+          "robotsTxtAuditScore": 0,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 19434,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 92,
+            "accessibility": 90,
+            "bestPractices": 100,
+            "seo": 92
+          },
+          "metrics": {
+            "fcpMs": 1362,
+            "lcpMs": 1887,
+            "cls": 0.1399,
+            "tbtMs": 0,
+            "speedIndexMs": 3905,
+            "ttfbMs": 1905
+          },
+          "robotsTxtAuditScore": 0,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 20181,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 92,
+            "accessibility": 90,
+            "bestPractices": 100,
+            "seo": 92
+          },
+          "metrics": {
+            "fcpMs": 1366,
+            "lcpMs": 1891,
+            "cls": 0.1399,
+            "tbtMs": 0,
+            "speedIndexMs": 3750,
+            "ttfbMs": 1774
+          },
+          "robotsTxtAuditScore": 0,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 0,
+          "stderrSnippet": ""
+        }
+      ],
+      "medians": {
+        "performance": 92,
+        "accessibility": 90,
+        "bestPractices": 100,
+        "seo": 92,
+        "fcpMs": 1362,
+        "lcpMs": 1887,
+        "cls": 0.1399,
+        "tbtMs": 0,
+        "speedIndexMs": 3905,
+        "ttfbMs": 1905
+      }
+    },
+    "desktopHome": {
+      "runs": [
+        {
+          "exitCode": 0,
+          "durationMs": 19417,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 94,
+            "accessibility": 90,
+            "bestPractices": 100,
+            "seo": 92
+          },
+          "metrics": {
+            "fcpMs": 369,
+            "lcpMs": 1249,
+            "cls": 0.0685,
+            "tbtMs": 1,
+            "speedIndexMs": 1498,
+            "ttfbMs": 1870
+          },
+          "robotsTxtAuditScore": 0,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 19397,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 97,
+            "accessibility": 90,
+            "bestPractices": 100,
+            "seo": 92
+          },
+          "metrics": {
+            "fcpMs": 377,
+            "lcpMs": 437,
+            "cls": 0.0723,
+            "tbtMs": 0,
+            "speedIndexMs": 1534,
+            "ttfbMs": 1808
+          },
+          "robotsTxtAuditScore": 0,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 0,
+          "stderrSnippet": ""
+        },
+        {
+          "exitCode": 0,
+          "durationMs": 19669,
+          "runtimeError": null,
+          "runWarnings": [],
+          "categories": {
+            "performance": 98,
+            "accessibility": 90,
+            "bestPractices": 100,
+            "seo": 92
+          },
+          "metrics": {
+            "fcpMs": 369,
+            "lcpMs": 429,
+            "cls": 0.0723,
+            "tbtMs": 0,
+            "speedIndexMs": 1444,
+            "ttfbMs": 1768
+          },
+          "robotsTxtAuditScore": 0,
+          "metaDescAuditScore": 1,
+          "listAuditScore": 0,
+          "stderrSnippet": ""
+        }
+      ],
+      "medians": {
+        "performance": 97,
+        "accessibility": 90,
+        "bestPractices": 100,
+        "seo": 92,
+        "fcpMs": 369,
+        "lcpMs": 437,
+        "cls": 0.0723,
+        "tbtMs": 0,
+        "speedIndexMs": 1498,
+        "ttfbMs": 1808
+      }
+    },
+    "mobileSplitAcSpotCheck": null
+  },
+  "peakMemory": {
+    "procCount": 2,
+    "workingSetMB": 1125.75,
+    "privateMB": 1484.29,
+    "hostFreeRamMB": 5000.33
+  },
+  "cleanup": {
+    "port9411ListenersAfter": 0,
+    "playgroundProcsAfter": 0
+  }
+}
